@@ -1,0 +1,1 @@
+Drop photos here and add them to the G object in index.html.
